@@ -13,4 +13,7 @@
 - **Unreachable Code:** Anything written below `return` inside the same block never executes.
 - **Default Parameters:** Always place parameters with defaults after required parameters (`def split_bill(bill, tip_percent=10, people=2):`).
 - **Automated Verification:** `assert expr == expected` exits silently when true and raises `AssertionError` on any mismatch (including extra spaces).
+- **Operator Precedence (`Logic Error`):** Wrap addition in parentheses (`(a + b) / 2`) so `/` does not execute before `+`.
+- **String Quotes in `assert` (`SyntaxError`):** Always wrap expected string outputs in `"..."` inside `assert` checks.
+- **Variable Shadowing:** Variables assigned inside a `def` block stay local and do not overwrite outer variables with the same name.
 

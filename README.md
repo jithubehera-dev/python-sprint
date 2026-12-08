@@ -21,4 +21,5 @@ Daily hands-on Python projects built from scratch in Termux with automated `asse
 
 - `day01/` — Core math, input/output, and string cleanup scripts (`bill_splitter.py`, `day01_q1.py`, `day01_q2.py`, `day01_q3.py`, `day01_seconds.py`).
 - `day02/` — Reusable functions, default parameters, and `assert`-verified helpers (`cold_rebuild.py`, `math_helpers.py`, `bill_splitter_v2.py`, `text_helpers.py`).
+- `practice/` — Day 1–2 integration drills and `assert`-verified capstone (`day2_mastery.py`, `day01_02_capstone.py`).
 
