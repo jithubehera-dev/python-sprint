@@ -17,3 +17,13 @@
 - **String Quotes in `assert` (`SyntaxError`):** Always wrap expected string outputs in `"..."` inside `assert` checks.
 - **Variable Shadowing:** Variables assigned inside a `def` block stay local and do not overwrite outer variables with the same name.
 
+## Day 3 Engineering Log — Conditionals (`if`, `elif`, `else`)
+
+### What I Built
+Today I built five pure conditional functions inside `day03/` (`deep.py`, `bank.py`, `extensions.py`, `interpreter.py`, and `meal.py`). Each function cleans raw string input, evaluates conditions using comparison and logical operators, and returns an exact value verified by automated `assert` gates.
+
+### Bug I Hit & Root Cause
+In `meal.py`, I wrote `time_str.strip().split(" : ")` with spaces around the colon instead of `.split(":")`, causing a `ValueError: not enough values to unpack`. I also caught an off-by-one boundary error on `"7:00"` by using `<` instead of `<=`.
+
+### Key Rule Learned
+When combining checks with `or`, you must repeat the full comparison on each side (for example, `answer == "42" or answer == "forty-two"`). In addition, `.split(separator)` must match the exact delimiter without extra spaces, and boundary values must use `<=` or `>=`.
