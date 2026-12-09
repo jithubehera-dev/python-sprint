@@ -17,13 +17,12 @@
 - **String Quotes in `assert` (`SyntaxError`):** Always wrap expected string outputs in `"..."` inside `assert` checks.
 - **Variable Shadowing:** Variables assigned inside a `def` block stay local and do not overwrite outer variables with the same name.
 
-## Day 3 Engineering Log — Conditionals (`if`, `elif`, `else`)
+## Topic 3: Conditionals, Boolean Logic & Pattern Matching
 
-### What I Built
-Today I built five pure conditional functions inside `day03/` (`deep.py`, `bank.py`, `extensions.py`, `interpreter.py`, and `meal.py`). Each function cleans raw string input, evaluates conditions using comparison and logical operators, and returns an exact value verified by automated `assert` gates.
+- **Branch Priority (`if` / `elif` / `else`):** Order specific conditions before broad ones (`startswith("hello")` before `startswith("h")`) because Python stops at the first `True` branch.
+- **Chained Comparisons:** Write ranges in ascending order with `<=` (`7.0 <= t <= 8.0`) instead of repeating the variable with `and`.
+- **Exact String & Return Contracts:** Match exact return types (`0` vs `"0"`) and casing (`"Yes"` vs `"YES"`, `"breakfast time"` vs `"Breakfast time"`) before running `assert` gates.
+- **Delimiter Mismatch (`ValueError`):** Calling `.split(" ")` or `.split(" : ")` on `"7:30"` fails with `not enough values to unpack`; match the exact separator (`":"`).
+- **Missing Colon / Indentation:** Omitting `:` after `if`/`elif`/`else` raises `SyntaxError`; inconsistent block spacing raises `IndentationError`.
 
-### Bug I Hit & Root Cause
-In `meal.py`, I wrote `time_str.strip().split(" : ")` with spaces around the colon instead of `.split(":")`, causing a `ValueError: not enough values to unpack`. I also caught an off-by-one boundary error on `"7:00"` by using `<` instead of `<=`.
 
-### Key Rule Learned
-When combining checks with `or`, you must repeat the full comparison on each side (for example, `answer == "42" or answer == "forty-two"`). In addition, `.split(separator)` must match the exact delimiter without extra spaces, and boundary values must use `<=` or `>=`.
