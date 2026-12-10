@@ -1,6 +1,4 @@
-git add day03/order_router.py README.md
-git commit -m "Complete Day 3 order router and mark Topic 3 done"
-git push
+
 
 
 # Python Sprint (December 2026)
