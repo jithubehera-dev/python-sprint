@@ -1,3 +1,6 @@
+git add day03/order_router.py README.md
+git commit -m "Complete Day 3 order router and mark Topic 3 done"
+git push
 
 
 # Python Sprint (December 2026)
@@ -22,5 +25,5 @@ Daily hands-on Python projects built from scratch in Termux with automated `asse
 - `day01/` — Core math, input/output, and string cleanup scripts (`bill_splitter.py`, `day01_q1.py`, `day01_q2.py`, `day01_q3.py`, `day01_seconds.py`).
 - `day02/` — Reusable functions, default parameters, and `assert`-verified helpers (`cold_rebuild.py`, `math_helpers.py`, `bill_splitter_v2.py`, `text_helpers.py`).
 - `practice/` — Day 1–2 integration drills and `assert`-verified capstone (`day2_mastery.py`, `day01_02_capstone.py`).
-- `day03/` — CS50P Conditionals drills with `assert` gates (`deep.py`, `bank.py`, `extensions.py`, `interpreter.py`, `meal.py`).
+- `day03/` — CS50P Conditionals drills with `assert` gates (`deep.py`, `bank.py`, `extensions.py`, `interpreter.py`, `meal.py`,`order_router.py).
 
