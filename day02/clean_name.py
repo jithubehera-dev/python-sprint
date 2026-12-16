@@ -7,3 +7,4 @@ def clean_name(text):
 
 assert clean_name("JaNe DoE") == "Doe, Jane"
 assert clean_name("JitHu BEHERA") == "Behera, Jithu"
+
